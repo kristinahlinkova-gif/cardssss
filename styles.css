@@ -8,17 +8,33 @@
    ===================================================================== */
 
 /* ---------- 1. Design tokens ---------- */
+
 :root{
-  /* felt */
-  --felt-hi:#1f7a43; --felt:#14532d; --felt2:#0a3219; --felt-deep:#06170d;
-  /* gold */
-  --gold:#f5c542; --gold-hi:#fbe08a; --gold-lo:#c8921a;
-  --gold-line:rgba(245,197,66,.42); --gold-faint:rgba(245,197,66,.18);
-  /* neutrals */
-  --cream:#fbf6e6; --paper:#fffdf6; --text:#f6f0dc;
-  --red:#c8102e; --ink:#14171c;
-  --burgundy:#7a1424; --burgundy-dk:#4a0b16;
+  /* felt - charcoal grey */
+  --felt-hi:#666666;
+  --felt:#454545;
+  --felt2:#303030;
+  --felt-deep:#191919;
+
+  /* gold - silver */
+  --gold:#c8c8c8;
+  --gold-hi:#eeeeee;
+  --gold-lo:#999999;
+  --gold-line:rgba(200,200,200,.42);
+  --gold-faint:rgba(200,200,200,.18);
+
+  /* neutrals - monochrome */
+  --cream:#e8e8e8;
+  --paper:#f7f7f7;
+  --text:#eeeeee;
+  --red:#b0b0b0;
+  --ink:#141414;
+  --burgundy:#555555;
+  --burgundy-dk:#292929;
+
   /* type */
+}
+
   --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
   /* card sizes: hand/piles, and the smaller size used inside melds */
